@@ -2,7 +2,7 @@
 
 ## Context
 
-On 2026-11-30, while documenting the admin resource SegmentSettingsBilling (`shared/ProAbonoBO/resources/admin/segment-settings-billing/`), the production list `GET /Organization/Segments/SettingsBilling` returned 556 items. Two of them, segments `1596` and `1513`, carry no `IdBusiness` field at all; every other item has one.
+On 2026-11-30, while documenting the admin resource SegmentSettingsBilling (`shared/ProAbonoBO/resources/platform/segment-settings-billing/`), the production list `GET /Organization/Segments/SettingsBilling` returned 556 items. Two of them, segments `1596` and `1513`, carry no `IdBusiness` field at all; every other item has one.
 
 The current explanation: a segment loses its `IdBusiness` while a deletion process is in progress. It is not settled which deletion this is — the segment's own, its business's, or either one.
 

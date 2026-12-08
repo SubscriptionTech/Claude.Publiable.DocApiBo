@@ -21,6 +21,6 @@ The following files in `shared/ProAbonoBO` are referenced when authoring but are
 |------|----------|
 | `shared/ProAbonoBO/resources/` | Source markdown — used for authoring and kept in sync with the spec |
 | `shared/ProAbonoBO/specs/` | Authoring conventions — internal use only |
-| `shared/ProAbonoBO/specs/enum.md` | Authoring Concepts pages |
-| `shared/ProAbonoBO/specs/convention.md` | Authoring Authentication pages |
+| `shared/ProAbonoBO/specs/enum/` | Authoring Concepts pages |
+| `shared/ProAbonoBO/specs/convention/` | Authoring Authentication pages |
 | `shared/ProAbonoBO/specs/actions.md` | Cross-resource flows — authoring Guides |

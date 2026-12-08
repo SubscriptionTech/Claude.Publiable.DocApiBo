@@ -2,7 +2,7 @@
 
 ## Context
 
-On 2026-11-30, the admin resource SegmentSettingsBilling was documented in `shared/ProAbonoBO/resources/admin/segment-settings-billing/`, from pre-production and production samples of `GET /Organization/Segments/SettingsBilling` and from the "Billing & Invoicing by segment" screen of the back office. Two points could not be settled from those sources.
+On 2026-11-30, the admin resource SegmentSettingsBilling was documented in `shared/ProAbonoBO/resources/platform/segment-settings-billing/`, from pre-production and production samples of `GET /Organization/Segments/SettingsBilling` and from the "Billing & Invoicing by segment" screen of the back office. Two points could not be settled from those sources.
 
 ## To settle
 

@@ -21,4 +21,4 @@ Both carry a mandate ID (`KeyGateway` starting with `MD`), a masked IBAN in `Nam
 
 ## Documentation
 
-`shared/ProAbonoBO/resources/admin/gateway-permission/index.md` documents `KeyCustomer` and `KeyBankAccount` as always set, and `gateway-permission.create.md` as required on creation. These two permissions are the exceptions.
+`shared/ProAbonoBO/resources/platform/gateway-permission/index.md` documents `KeyCustomer` and `KeyBankAccount` as always set, and `gateway-permission.create.md` as required on creation. These two permissions are the exceptions.

@@ -20,6 +20,6 @@ The mapping between each technical state and its functional status is missing as
 
 Get the values, ideally from the C# enums with their `LocaEN` descriptions, then update:
 
-- `shared/ProAbonoBO/resources/admin/business/index.md` — section *Business statuses*.
-- `shared/ProAbonoBO/resources/admin/segment/index.md` — section *Segment statuses*.
+- `shared/ProAbonoBO/resources/platform/business/index.md` — section *Business statuses*.
+- `shared/ProAbonoBO/resources/platform/segment/index.md` — section *Segment statuses*.
 - `shared/ProAbonoBO/specs/enum.md` — sections *Businesses* and *Segments*.

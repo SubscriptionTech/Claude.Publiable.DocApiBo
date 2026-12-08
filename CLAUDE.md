@@ -12,7 +12,7 @@
 
 These terms hold project-wide.
 
-- **OpenAPI spec** — the OpenAPI spec of the API Backoffice, as defined in the key terms of [shared/ProAbonoBO/CLAUDE.md](shared/ProAbonoBO/CLAUDE.md).
+- **OpenAPI spec** — the agent OpenAPI spec of the API Backoffice, as defined in the key terms of [shared/ProAbonoBO/CLAUDE.md](shared/ProAbonoBO/CLAUDE.md). It is the only OpenAPI spec this site uses: the platform OpenAPI spec, defined there too, is never published on this site.
 
 ## How Claude interacts with this project
 

@@ -2,7 +2,7 @@
 
 ## Context
 
-The admin resource `SegmentSettingsHostedPage` (`GET` and `PATCH` on `/Organization/Segments/{segmentId}/SettingsHostedPage`, list on `/Organization/Segments/SettingsHostedPage`) is documented in `shared/ProAbonoBO/resources/admin/segment-settings-hostedpage/`.
+The admin resource `SegmentSettingsHostedPage` (`GET` and `PATCH` on `/Organization/Segments/{segmentId}/SettingsHostedPage`, list on `/Organization/Segments/SettingsHostedPage`) is documented in `shared/ProAbonoBO/resources/platform/segment-settings-hostedpage/`.
 
 Its `Theme` field is documented as a free string, "Theme of the hosted pages", with no list of values.
 

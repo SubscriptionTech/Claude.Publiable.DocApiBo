@@ -11,7 +11,7 @@ Production data, 2026-11-30:
 
 ## Current documentation
 
-`shared/ProAbonoBO/resources/admin/webhook-notification/index.md` describes the field as "Whether the notification is marked as failed. It can be `false` while `StatusLatestSending` is an error code".
+`shared/ProAbonoBO/resources/platform/webhook-notification/index.md` describes the field as "Whether the notification is marked as failed. It can be `false` while `StatusLatestSending` is an error code".
 
 ## To settle
 

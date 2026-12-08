@@ -22,4 +22,4 @@ Webhook 1728 is filtered as if it had been updated after 2023-06-01, while the A
 
 ## Consequence for the documentation
 
-`shared/ProAbonoBO/resources/admin/webhook/webhook.list.md` does not document `dateUpdateMin` and `dateUpdateMax`. Once the behavior is explained or fixed, add them, or state their actual meaning.
+`shared/ProAbonoBO/resources/platform/webhook/webhook.list.md` does not document `dateUpdateMin` and `dateUpdateMax`. Once the behavior is explained or fixed, add them, or state their actual meaning.

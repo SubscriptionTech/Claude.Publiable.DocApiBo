@@ -12,6 +12,6 @@ The request bodies also guess how the field is written: `IdNamespace` is listed 
 
 Find out what a namespace is and whether `IdNamespace` can be set or changed, then update:
 
-- `shared/ProAbonoBO/resources/admin/business/index.md` — the `IdNamespace` row of the object table.
-- `shared/ProAbonoBO/resources/admin/business/business.list.md` — the `idNamespace` query parameter.
-- `shared/ProAbonoBO/resources/admin/business/business.create.md` and `business.update.md` — request body tables.
+- `shared/ProAbonoBO/resources/platform/business/index.md` — the `IdNamespace` row of the object table.
+- `shared/ProAbonoBO/resources/platform/business/business.list.md` — the `idNamespace` query parameter.
+- `shared/ProAbonoBO/resources/platform/business/business.create.md` and `business.update.md` — request body tables.

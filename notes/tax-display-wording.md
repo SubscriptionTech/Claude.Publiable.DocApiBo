@@ -28,4 +28,4 @@ Changes:
 ## To do
 
 1. Correct the texts in the back office.
-2. Once the back office says "detailed quote", align the description of `IsIncludingTaxes` in `shared/ProAbonoBO/resources/admin/segment-settings-hostedpage/index.md` and `segment-settings-hostedpage.update.md`, which currently say "detailed quoting".
+2. Once the back office says "detailed quote", align the description of `IsIncludingTaxes` in `shared/ProAbonoBO/resources/platform/segment-settings-hostedpage/index.md` and `segment-settings-hostedpage.update.md`, which currently say "detailed quoting".

@@ -9,7 +9,7 @@ The API Backoffice documentation describes two ways to enable a webhook:
   1. `webhook.send-verification-code` — `GET /Notification/Webhooks/{id}/Verification?sendCode=true`. ProAbono sends a POST request carrying a verification code to the URL of the webhook. The call returns `200`, and its body is the content returned by the URL of the webhook.
   2. `webhook.verify` — `POST /Notification/Webhooks/{id}/Verification?code={code}&echo=true`. The code received at the URL is submitted back. If it is correct, the webhook is enabled.
 
-These actions are documented in `shared/ProAbonoBO/resources/admin/webhook/`. The points below are still unknown, so the documentation of step 2 has no response section and does not explain `echo`.
+These actions are documented in `shared/ProAbonoBO/resources/platform/webhook/`. The points below are still unknown, so the documentation of step 2 has no response section and does not explain `echo`.
 
 ## Questions
 
