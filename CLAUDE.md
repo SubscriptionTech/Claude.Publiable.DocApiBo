@@ -94,11 +94,16 @@ Sequential means gapless, not unprefixed: inside a complex answer, those numbers
 
 ### When Claude makes a complex answer
 
-When an answer contains more than the summary of the actions performed — for example, decisions to settle, open points, or things the user should be aware of (list not exhaustive) — all of those points must be gathered at the very end of the answer, in a single zone introduced by its own heading (a Markdown heading or a bold line) reading **For you to check**, so the user cannot miss them.
+When an answer contains more than the summary of the actions performed — for example, decisions to settle, open points, or things the user should be aware of (list not exhaustive) — all of those points must be gathered at the very end of the answer, in a single zone introduced by its own Markdown heading reading **For you to check**, so the user cannot miss them.
 
-That zone is always the last heading of the answer: the rest of the answer may carry headings of its own, but none follows **For you to check**.
+That zone is always the last section of the answer: the rest of the answer may carry headings of its own, but no heading follows **For you to check** other than the headings of its points.
 
-Every numbered point of such an answer must carry a prefix, written in bold so it stands out in the flow of the text, so that two lists never share the same numbering:
+Every numbered point of such an answer is written as a heading followed by its content:
+
+- **The heading** is a bold line on its own, holding the prefixed number and a short title that names the point, separated by an em dash — for example, `**user-2 — Pick the retry limit**`.
+- **The content** starts on the line right after the heading, with no blank line in between, and describes the point: what Claude did, or what the user needs to check, decide, or be aware of.
+
+The prefix keeps two lists from ever sharing the same numbering:
 
 - **done-1**, **done-2**… — a task Claude has done.
 - **user-1**, **user-2**… — a point the user needs to check, decide, or be aware of.
